@@ -9,7 +9,7 @@ const Hero = () => {
         {/* LEFT */}
         <div className="hero-content">
           <h1 className="hero-title">
-            Tahun Pelayanan 2026 <br />
+            Tahun Pelayanan 26 <br />
           </h1>
           <h2 className="hero-title2">
             Tahun <br />
