@@ -6,15 +6,15 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer-container">
         <div className="footer-column">
-          <h2 className="footer-logo">VaultEdge</h2>
-          <p>
+          <h2 className="footer-logo">GKI Viadolorosa Ridgecamp</h2>
+          {/* <p>
             Helping businesses grow with innovative digital solutions and modern
             technology.
-          </p>
+          </p> */}
         </div>
 
-        <div className="footer-column">
-          <h3>Company</h3>
+        {/* <div className="footer-column">
+          <h3></h3>
           <ul>
             <li>
               <a href="#">About Us</a>
@@ -29,22 +29,25 @@ export default function Footer() {
               <a href="#">Blog</a>
             </li>
           </ul>
-        </div>
+        </div> */}
 
         <div className="footer-column">
-          <h3>Services</h3>
+          <h3>Social Media</h3>
           <ul>
             <li>
-              <a href="#">Web Development</a>
+              <a href="http://www.youtube.com/@gkiviadolorosaridgecamp5889">
+                YouTube
+              </a>
             </li>
             <li>
-              <a href="#">Mobile Apps</a>
+              <a href="https://www.instagram.com/gki_viadolorosarc?hvrq=dXF4NjlhMTkwamlm">
+                Instagram
+              </a>
             </li>
             <li>
-              <a href="#">UI / UX Design</a>
-            </li>
-            <li>
-              <a href="#">Consulting</a>
+              <a href="https://www.facebook.com/share/1Lum3hAk3G/?mibextid=wwXIfr">
+                Facebook
+              </a>
             </li>
           </ul>
         </div>
@@ -60,7 +63,7 @@ export default function Footer() {
       </div>
 
       <div className="footer-bottom">
-        © 2026 VaultEdge. All Rights Reserved.
+        © 2026 Developed by Multimedia Viadolorosa
       </div>
     </footer>
   );
