@@ -1,0 +1,155 @@
+.pastor {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  background: #ffff;
+  overflow: hidden;
+  padding: 100px 0;
+}
+
+.pastor-container {
+  max-width: 1320px;
+  width: 100%;
+
+  margin: auto;
+
+  padding: 0 40px;
+
+  display: grid;
+  grid-template-columns:2fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.pastor-content {
+  color: white;
+}
+
+.pastor-badge {
+  display: inline-block;
+  color: #d4af37;
+  font-size: .9rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.pastor-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: 30px;
+  line-height: 1.2;
+  color: #021d45;
+}
+
+.pastor-content p {
+  color:#021d45;
+  font-size: 1.05rem;
+  line-height: 1.9;
+  margin-bottom: 24px;
+}
+
+.pastor-btn {
+  margin-top: 15px;
+
+  padding: 16px 32px;
+
+  border: 2px solid white;
+
+  background: transparent;
+
+  color: white;
+
+  border-radius: 10px;
+
+  font-size: 1rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.pastor-btn:hover {
+  background: white;
+  color: #021d45;
+}
+
+/* IMAGE */
+
+.pastor-image-wrapper {
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle-bg {
+  position: absolute;
+
+  width: 480px;
+  height: 480px;
+
+  background: rgba(255,255,255,.12);
+
+  border-radius: 50%;
+}
+
+.pastor-image {
+  position: relative;
+
+  width: 100%;
+  max-width: 550px;
+
+  z-index: 2;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+
+  .pastor {
+    min-height: auto;
+  }
+
+  .pastor-container {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .pastor-content {
+    text-align: center;
+    order: 2;
+  }
+
+  .pastor-image-wrapper {
+    order: 1;
+  }
+
+  .pastor-btn {
+    width: 100%;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+
+  .pastor-container {
+    padding: 0 20px;
+  }
+
+  .circle-bg {
+    width: 280px;
+    height: 280px;
+  }
+
+  .pastor-title {
+    font-size: 2.2rem;
+  }
+
+  .pastor-content p {
+    font-size: .95rem;
+  }
+}
