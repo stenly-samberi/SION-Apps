@@ -42,8 +42,7 @@ export default function Navbar() {
           </ul>
 
           <div className="navbar-actions">
-            <button className="cta-btn">Get Started</button>
-
+            <button className="cta-btn">Daftar!</button>
             <button
               className="hamburger"
               onClick={() => setMenuOpen(!menuOpen)}
