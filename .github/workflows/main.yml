@@ -1,7 +1,7 @@
 on:
   push:
     branches:
-      - main
+      - master
 name: 🚀 Deploy website https://viadolorosa.id/
 #ini bagian website
 jobs:
