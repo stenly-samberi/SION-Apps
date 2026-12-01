@@ -31,7 +31,7 @@ export default function Navbar() {
               <a href="#home">Home</a>
             </li>
             <li>
-              <a href="#about">About</a>
+              <a href="#about">About us</a>
             </li>
             <li>
               <a href="#services">Services</a>
