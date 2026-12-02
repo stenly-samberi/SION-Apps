@@ -1,7 +1,7 @@
 import React from "react";
 import Service1 from "../../../assets/service1.jpeg";
 import Service2 from "../../../assets/service2.jpg";
-import News3 from "../../../assets/News3.png";
+import Service3 from "../../../assets/panti.jpeg";
 import "./Whyus.css";
 import { Truncate } from "../../../utils/Truncate";
 
@@ -9,7 +9,7 @@ const Whyus = () => {
   const newsData = [
     {
       category: "Diakonia",
-      image: Service1,
+      image: Service3,
       title: "Pelayanan Diakonia Panti Asuhan Kasih Hulda Timika ",
       description:
         "Pelayanan diakonia ini dilakukan pada tanggal 17 Oktober 2026, yang diwakilkan oleh majelis dan jemaat",

@@ -51,15 +51,10 @@
 .logo-icon {
   width: 42px;
   height: 42px;
-
-  background: var(--primary);
-
   border-radius: 12px;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   color: var(--navy);
   font-size: 1.25rem;
   font-weight: 700;

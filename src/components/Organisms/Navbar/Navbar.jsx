@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import "./Navbar.css";
+import Logo from "../../../assets/logoGKI.png";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -22,7 +23,7 @@ export default function Navbar() {
       <nav className="navbar">
         <div className="navbar-container">
           <a href="/" className="logo">
-            <span className="logo-icon">V</span>
+            <img src={Logo} className="logo-icon"></img>
             <span className="logo-text">GKI Viadolorosa Ridgecamp</span>
           </a>
 
