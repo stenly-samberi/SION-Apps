@@ -7,7 +7,7 @@ const Balance = () => {
       <section className="cashflow">
         <div className="cashflow-header">
           <h2>Info Keuangan Jemaat</h2>
-          <p>Pantau kondisi keuangan dan transaksi dengan mudah</p>
+          {/* <p>Pantau kondisi keuangan dan transaksi dengan mudah</p> */}
         </div>
 
         <div className="cashflow-grid">

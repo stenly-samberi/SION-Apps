@@ -44,10 +44,7 @@ const Whyus = () => {
               <span> Our Service</span>
             </h2>
 
-            <p className="news-description">
-              Stay ahead with expert commentary, market analysis, and actionable
-              financial tips.
-            </p>
+            <p className="news-description"></p>
           </div>
 
           <div className="news-grid">

@@ -1,13 +1,10 @@
 .cashflow {
   min-height: 50vh;
-
   display: flex;
   flex-direction: column;
   justify-content: center;
-
   padding: 80px 20px;
-
-  background: #f8f9fb;
+  background: #d3d4d7;
 }
 
 .cashflow-header {
